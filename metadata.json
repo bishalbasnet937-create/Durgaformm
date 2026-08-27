@@ -1,0 +1,6 @@
+{
+  "name": "दुर्गा कृषि तथा पशुपंक्षी फर्म दैलेख",
+  "description": "दुर्गा कृषि तथा पशुपंक्षी फर्म, डुङ्गेश्वर–२, दैलेखको आधुनिक, मोबाइल-मैत्री वेबसाइट र पूर्ण व्यवस्थापन एडमिन प्यानल (Durga Krishi & Livestock Farm)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
